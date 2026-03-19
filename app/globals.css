@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-green-primary: #008751;
+  --color-green-light: #00a863;
+  --color-green-dark: #006b40;
+  --color-green-50: #ecfdf5;
+  --color-green-100: #d1fae5;
+  --color-yellow-accent: #FCD116;
+  --color-yellow-light: #fde047;
+  --color-yellow-50: #fefce8;
+  --color-red-alert: #E8112D;
+  --color-red-light: #f87171;
+
+  --color-background: #ffffff;
+  --color-foreground: #0f172a;
+  --color-muted: #64748b;
+  --color-muted-light: #94a3b8;
+  --color-border: #e2e8f0;
+  --color-border-light: #f1f5f9;
+  --color-card: #ffffff;
+  --color-card-hover: #f8fafc;
+  --color-surface: #f8fafc;
+  --color-surface-dark: #f1f5f9;
+  --color-ink-soft: #10243d;
+  --color-hero-cream: #fff8e6;
+
+  --font-sans: var(--font-sora);
+  --font-mono: var(--font-geist-mono);
+
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.03);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.04), 0 1px 2px -1px rgb(0 0 0 / 0.03);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.03);
+  --shadow-lg: 0 10px 25px -3px rgb(0 0 0 / 0.06), 0 4px 6px -4px rgb(0 0 0 / 0.03);
+  --shadow-xl: 0 20px 40px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.03);
+  --shadow-glow: 0 0 0 1px rgb(0 135 81 / 0.08), 0 4px 16px rgb(0 135 81 / 0.1);
+  --shadow-panel: 0 24px 80px -28px rgb(15 23 42 / 0.22);
+  --shadow-card-premium:
+    0 1px 1px rgb(15 23 42 / 0.02),
+    0 10px 35px -18px rgb(15 23 42 / 0.12),
+    0 24px 60px -30px rgb(15 23 42 / 0.18);
+}
+
